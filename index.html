@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Do'kon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="product-section">
+            <img src="https://img.icons8.com/color/96/apple.png" alt="Olma" class="product-img">
+            <div>
+                <button onclick="minus()" id="minus-btn">-</button>
+                <span id="quantity">0</span>
+                <button onclick="plus()" id="plus-btn">+</button>
+            </div>
+            <button onclick="addToCart()" id="add-to-cart">Savatga</button>
+            <p>Narxi: <span id="price">15000</span></p>
+            <p>Summa: <span id="summ">0</span></p>
+            <p>Nomi: Karvak olmasi</p>
+        </div>
+        <div class="cart-section">
+            <div class="cart-icon">&#128722;</div>
+            <p>Maxsulot miqdori: <span id="cartQTY">0</span></p>
+            <p>Maxsulot uchun to'lov: <span id="cartTotal">0</span></p>
+            <button onclick="paying()">To'lash</button>
+            <button onclick="cancel()">Bekor qilish</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
